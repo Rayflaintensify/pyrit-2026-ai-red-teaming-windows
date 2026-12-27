@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="PyRIT 2026 logo" width="96"></p>
 <h1 align="center">PyRIT 2026</h1>
 <p align="center">Open-source AI red teaming toolkit: command line scanner, CoPyRIT browser GUI and a Python framework for testing LLM apps</p>
+<p align="center"><b>PyRIT 2026 1.2.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -142,6 +143,14 @@ pyrit_scan is a single command that runs a scenario and exits, which suits CI an
 Yes. HTTP and WebSocket targets send requests to any endpoint, the Playwright target drives a browser for chat widgets and web apps, and a custom target class covers anything else. That is the usual way to test a full RAG or agent pipeline instead of a bare model.
 
 </details>
+
+<details>
+<summary>Where can I download PyRIT 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the PyRIT 2026 1.2.1 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: pyrit 2026 free download, pyrit 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
