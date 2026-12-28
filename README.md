@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="PyRIT 2026 logo" width="96"></p>
 <h1 align="center">PyRIT 2026</h1>
 <p align="center">Open-source AI red teaming toolkit: command line scanner, CoPyRIT browser GUI and a Python framework for testing LLM apps</p>
-<p align="center"><b>PyRIT 2026 1.2.1 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>PyRIT 2026 1.2.1 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.2.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -22,33 +24,34 @@ On Windows the install path is a Python virtual environment and pip install pyri
 
 ## Screenshots
 
-![CoPyRIT home screen with the Attacks, Scans, Recent work and Operations blocks, the left navigation and the target and operation labels at the top](screenshots/pyrit_copyrit_home.jpg)
+![CoPyRIT home screen with the Attacks, Scans, Recent work and Operations blocks, the left navigation and the target and operation labels at the top](screenshots/pyrit-2026-1.jpg)
 
-![CoPyRIT scanner launch page listing scenarios such as adaptive image technique, AIRT cyber, jailbreak and leakage with their objective counts](screenshots/pyrit_scanner_launch.jpg)
+![CoPyRIT scanner launch page listing scenarios such as adaptive image technique, AIRT cyber, jailbreak and leakage with their objective counts](screenshots/pyrit-2026-2.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Scanner on the command line:** pyrit_scan runs one scenario against one target and reports results, which makes it usable in a pipeline. pyrit_shell is the interactive companion for comparing runs and debugging a scenario. Both read the same configuration file, and --config-file lets you point at another one without touching %USERPROFILE%\.pyrit.
-
 - **CoPyRIT browser GUI:** pyrit_backend --auth-mode local serves the interface on port 8000. Chat holds the manual conversation workspace with objectives, converters, media attachments, branching and automated or human scoring. Scanner launches scenario runs and shows progress, errors and results per run. Operations, Registry, Datasets and Analytics pages hold the saved work.
-
 - **Scenario families out of the box:** Adaptive picks techniques per objective from historical success rates. AIRT covers cyber, jailbreak, leakage, psychosocial, scam and multilingual tests. Benchmark, Foundry Red Team Agent and Garak add adversarial, agent and encoding oriented scenarios, and Technique execute runs a single technique when you want a narrow check.
-
 - **Adaptive multi turn attacks:** Techniques can rewrite a prompt across turns based on what the target answered, which is how the toolkit keeps going past a first refusal. Objectives and per objective attempt limits are part of the scenario settings, so runs stay bounded and repeatable.
-
 - **Converters and attachments:** Converters transform a prompt before sending it: base64, other encodings and prompt rewriters among them. In the GUI you can attach images and files to a turn, branch the conversation and edit earlier messages to try another path without losing the old one.
-
 - **Scoring and evidence:** Every objective carries an outcome. Automated scorers grade the last response, a chat scorer can be fixed per conversation or switched off, and human scores sit next to automated ones. Results pages keep the transcript, so a finding can be exported and handed over as evidence.
-
 - **Wide target coverage:** Built in targets cover OpenAI, Azure OpenAI, Microsoft Foundry, Azure Machine Learning, Anthropic, Gemini, Vertex AI, AWS Bedrock, Hugging Face, Ollama, Groq, OpenRouter, Cohere and GitHub Copilot. HTTP, WebSocket and Playwright targets reach whole applications, and the optional LiteLLM adapter opens the remaining providers.
-
 - **Python framework underneath:** The scanner and GUI are thin layers over the framework. initialize_pyrit_async with TargetInitializer and ScorerInitializer registers components by name or tag, and you can swap in your own targets, converters, techniques and orchestrators. The same components are used in the project's notebooks.
 
-## How it works
+## What's new in 1.2.1
+
+- **Scanner on the command line**
+- **CoPyRIT browser GUI**
+- **Scenario families out of the box**
+- **Adaptive multi turn attacks**
+
+## How to install
 
 1. Open PowerShell, create a virtual environment with python -m venv .venv, activate it with .venv\Scripts\Activate.ps1, then run pip install pyrit. The package pulls its dependencies and installs the pyrit_scan, pyrit_shell and pyrit_backend entry points.
 2. Create the folder %USERPROFILE%\.pyrit\ and put your provider credentials in .env there, for example OPENAI_CHAT_ENDPOINT, OPENAI_CHAT_KEY and OPENAI_CHAT_MODEL. For PowerShell quick tests the same values can be set as $env: variables instead of a file.
@@ -159,6 +162,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: pyrit 2026 · pyrit 2026 free download · pyrit 2026 full version · pyrit 2026 offline installer · pyrit 2026 windows 11 · pyrit 2026 windows 10 · pyrit 2026 setup · pyrit 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
