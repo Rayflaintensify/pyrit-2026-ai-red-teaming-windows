@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pyrit-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 PyRIT is the Python Risk Identification Tool for generative AI, a toolkit the Microsoft AI Red Team builds in the open under the microsoft/PyRIT repository. The repo has about 5.5k stars and an MIT license. It ships three ways to work with the same engine: the pyrit_scan command line scanner for repeatable assessments, the CoPyRIT browser interface for hands-on testing, and a Python framework for writing your own attacks. It is a tool for testing AI systems you are allowed to test, not a jailbreak collection.
@@ -29,7 +29,7 @@ On Windows the install path is a Python virtual environment and pip install pyri
 ![CoPyRIT scanner launch page listing scenarios such as adaptive image technique, AIRT cyber, jailbreak and leakage with their objective counts](screenshots/pyrit-2026-2.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pyrit-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -160,7 +160,7 @@ Use the download button on this page — it opens the PyRIT 2026 1.2.1 offline i
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_pyrit-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
