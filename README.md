@@ -34,7 +34,6 @@ On Windows the install path is a Python virtual environment and pip install pyri
 
 ## Features
 
-
 - **Scanner on the command line:** pyrit_scan runs one scenario against one target and reports results, which makes it usable in a pipeline. pyrit_shell is the interactive companion for comparing runs and debugging a scenario. Both read the same configuration file, and --config-file lets you point at another one without touching %USERPROFILE%\.pyrit.
 - **CoPyRIT browser GUI:** pyrit_backend --auth-mode local serves the interface on port 8000. Chat holds the manual conversation workspace with objectives, converters, media attachments, branching and automated or human scoring. Scanner launches scenario runs and shows progress, errors and results per run. Operations, Registry, Datasets and Analytics pages hold the saved work.
 - **Scenario families out of the box:** Adaptive picks techniques per objective from historical success rates. AIRT covers cyber, jailbreak, leakage, psychosocial, scam and multilingual tests. Benchmark, Foundry Red Team Agent and Garak add adversarial, agent and encoding oriented scenarios, and Technique execute runs a single technique when you want a narrow check.
@@ -154,7 +153,6 @@ Use the download button on this page — it opens the PyRIT 2026 1.2.1 offline i
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -162,9 +160,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_pyrit-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: pyrit 2026 · pyrit 2026 free download · pyrit 2026 full version · pyrit 2026 offline installer · pyrit 2026 windows 11 · pyrit 2026 windows 10 · pyrit 2026 setup · pyrit 2026 x64*
 
 ## Credits
 
